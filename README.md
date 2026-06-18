@@ -31,14 +31,14 @@
 ### 📊 Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rokoperki&show_icons=true&include_all_commits=true&hide_border=true&theme=dracula&icon_color=bd93f9&title_color=bd93f9" alt="github stats">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokoperki&layout=compact&hide_border=true&langs_count=8&theme=dracula&title_color=bd93f9" alt="top languages">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rokoperki&show_icons=true&hide_border=true&theme=dracula&icon_color=bd93f9&title_color=bd93f9&cache_seconds=86400" alt="github stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rokoperki&layout=compact&hide_border=true&langs_count=8&theme=dracula&title_color=bd93f9&cache_seconds=86400" alt="top languages">
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=rokoperki&hide_border=true&theme=dracula&ring=bd93f9&fire=ff79c6&currStreakLabel=bd93f9" alt="streak">
+  <img src="https://streak-stats.demolab.com/?user=rokoperki&hide_border=true&theme=dracula&ring=bd93f9&fire=ff79c6&currStreakLabel=bd93f9" alt="streak & total contributions">
 </p>
 
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=rokoperki&theme=dracula&no-frame=true&column=7&margin-w=8" alt="trophies">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rokoperki&hide_border=true&bg_color=282a36&color=bd93f9&line=ff79c6&point=f8f8f2&area=true&area_color=44475a" alt="contribution activity graph">
 </p>
